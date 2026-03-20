@@ -1,2 +1,3 @@
-# modern-ml-project-ryqw
-Automated issue comment bot repository
+# Modern Ml Project Ryqw
+
+Automated issue comment bot repository.
